@@ -2,7 +2,7 @@ from tkinter import *
 import random
 
 # open the file and read all the jokes
-file = open("randomJokes.txt", "r")
+file = open("Exercise 2 - Alexa tell me a Joke/randomJokes.txt", "r")
 lines = file.readlines()
 file.close()
 
