@@ -1,7 +1,7 @@
 from tkinter import *
 
 # open the file and read all the lines
-file = open("studentMarks.txt", "r")
+file = open("Exercise 3 - Student Manager/studentMarks.txt", "r")
 lines = file.readlines()
 file.close()
 
